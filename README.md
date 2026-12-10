@@ -18,6 +18,7 @@ _If you want to contribute to this list (please do), create a pull request or co
 
 ## Blogs and articles
 
+* [PolyAudit](https://polyaudit.site) - Read-only Polymarket wallet & slippage auditor with blind 50/50 out-of-sample backtests, +3¢ copy slippage simulation, 2026 taker fees, and thin-book detection.
 * [What is DeFi?](https://defipulse.com/blog/what-is-defi/)
 
 * [The Complete Beginner's Guide to Decentralized Finance (DeFi)](https://academy.binance.com/en/articles/the-complete-beginners-guide-to-decentralized-finance-defi)
